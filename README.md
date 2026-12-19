@@ -10,6 +10,10 @@ Power BI analysis of the ICC Men's T20 World Cup 2024, built from player, battin
 |---|---|
 | `T20-dashboard.pbix` | Main Power BI dashboard (T20 World Cup 2024) |
 | `screenshots/t20-dashboard.png` | Dashboard screenshot (Finishers view) |
+| `screenshots/t20-openers.png` | Openers view screenshot |
+| `screenshots/t20-middle-order.png` | Middle-order view screenshot |
+| `screenshots/t20-all-rounders.png` | ALL-ROUNDERS view screenshot |
+| `screenshots/t20-bowlers.png` | Bowlers view screenshot |
 | `ex-1.pbix` | Power BI exercise file |
 | `food.pbix` | Power BI exercise file |
 | `script_files/script.py` | Builds `t20_wc_2024_all_players_positions.csv` (player, team, runs, batting position, role) |
