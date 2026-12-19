@@ -15,6 +15,9 @@ Power BI analysis of the ICC Men's T20 World Cup 2024, built from player, battin
 | `script_files/script.py` | Builds `t20_wc_2024_all_players_positions.csv` (player, team, runs, batting position, role) |
 | `script_files/bowling.py` | Builds `t20_wc_2024_bowling_stats.csv` (bowling figures, type, batting position) |
 | `script_files/fill_styles_from_cricinfo_FIXED.py` | Scrapes ESPNcricinfo player profiles for batting/bowling styles |
+| `dash-board_theme.json` | Power BI dashboard theme (Dark Blue Orange) |
+| `backup/T20-dashboard-autosave-2026-02-20.pbix` | Earlier Power BI autosave copy of the dashboard |
+| `source_data/` | Raw T20 World Cup 2024 source data (CSVs, JSON, preprocessing notebook, scraping scripts) |
 | `T20_2024-records_csvfiles/` | Supporting record workbooks (see below) |
 | `T20_2024-records_csvfiles/match_summary_2026-01-17.xlsx` | Match summary records |
 | `T20_2024-records_csvfiles/t20_wc_2024_all_players_positions.xlsx` | All players with positions |

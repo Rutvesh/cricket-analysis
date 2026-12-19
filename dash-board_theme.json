@@ -1,0 +1,43 @@
+{
+  "name": "Dark Blue Orange Dashboard",
+  "background": "#0B1F3A",
+  "foreground": "#E5E7EB",
+  "tableAccent": "#F97316",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{
+          "color": "#FFFFFF"
+        }],
+        "background": [{
+          "color": "#142B4D",
+          "transparency": 0
+        }],
+        "border": [{
+          "color": "#334155"
+        }]
+      }
+    },
+    "button": {
+      "*": {
+        "fill": [{
+          "color": "#142B4D"
+        }],
+        "border": [{
+          "color": "#334155"
+        }],
+        "text": [{
+          "color": "#E5E7EB"
+        }]
+      }
+    }
+  },
+  "dataColors": [
+    "#60A5FA",
+    "#F97316",
+    "#34D399",
+    "#A78BFA",
+    "#F43F5E",
+    "#22C55E"
+  ]
+}
